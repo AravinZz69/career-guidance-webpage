@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermediate - Career Compass</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <h3>Career Compass</h3>
+        </div>
+        <div class="navbar-menu" id="navbarMenu">
+            <a href="home.html" class="nav-item">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="after10th.html" class="nav-item">
+                <i class="fas fa-graduation-cap"></i> After 10th
+            </a>
+            <a href="intermediate.html" class="nav-item active">
+                <i class="fas fa-book"></i> Intermediate
+            </a>
+            <a href="diploma.html" class="nav-item">
+                <i class="fas fa-certificate"></i> Diploma
+            </a>
+            <a href="btech.html" class="nav-item">
+                <i class="fas fa-cog"></i> B.Tech
+            </a>
+            <a href="degree.html" class="nav-item">
+                <i class="fas fa-university"></i> Degree
+            </a>
+            <a href="career-opportunities.html" class="nav-item">
+                <i class="fas fa-briefcase"></i> Careers
+            </a>
+            <a href="contact.html" class="nav-item">
+                <i class="fas fa-phone"></i> Contact
+            </a>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+        <button class="navbar-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Intermediate (11th & 12th)</h1>
+            <p>Choose your intermediate stream wisely - it's the foundation for your future career. Each stream opens different doors of opportunity.</p>
+        </div>
+
+        <div class="streams-grid">
+            <div class="stream-card">
+                <div class="stream-icon">
+                    <i class="fas fa-calculator"></i>
+                </div>
+                <h3>MPC (Mathematics, Physics, Chemistry)</h3>
+                <p>Perfect for aspiring engineers, scientists, and technology professionals.</p>
+                <div class="subjects">
+                    <h4>Subjects:</h4>
+                    <ul>
+                        <li>Mathematics</li>
+                        <li>Physics</li>
+                        <li>Chemistry</li>
+                        <li>English</li>
+                    </ul>
+                </div>
+                <div class="careers">
+                    <h4>Career Options:</h4>
+                    <ul>
+                        <li>Engineering</li>
+                        <li>Architecture</li>
+                        <li>Pure Sciences</li>
+                        <li>Research</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="stream-card">
+                <div class="stream-icon">
+                    <i class="fas fa-microscope"></i>
+                </div>
+                <h3>BiPC (Biology, Physics, Chemistry)</h3>
+                <p>Ideal for students interested in medical and life sciences.</p>
+                <div class="subjects">
+                    <h4>Subjects:</h4>
+                    <ul>
+                        <li>Biology</li>
+                        <li>Physics</li>
+                        <li>Chemistry</li>
+                        <li>English</li>
+                    </ul>
+                </div>
+                <div class="careers">
+                    <h4>Career Options:</h4>
+                    <ul>
+                        <li>Medicine</li>
+                        <li>Dentistry</li>
+                        <li>Pharmacy</li>
+                        <li>Biotechnology</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="stream-card">
+                <div class="stream-icon">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+                <h3>MEC (Mathematics, Economics, Commerce)</h3>
+                <p>Great foundation for business, economics, and commerce careers.</p>
+                <div class="subjects">
+                    <h4>Subjects:</h4>
+                    <ul>
+                        <li>Mathematics</li>
+                        <li>Economics</li>
+                        <li>Commerce</li>
+                        <li>English</li>
+                    </ul>
+                </div>
+                <div class="careers">
+                    <h4>Career Options:</h4>
+                    <ul>
+                        <li>CA/CS</li>
+                        <li>Banking</li>
+                        <li>Business Management</li>
+                        <li>Economics</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="stream-card">
+                <div class="stream-icon">
+                    <i class="fas fa-balance-scale"></i>
+                </div>
+                <h3>CEC (Commerce, Economics, Civics)</h3>
+                <p>Focus on commerce and social sciences for diverse career options.</p>
+                <div class="subjects">
+                    <h4>Subjects:</h4>
+                    <ul>
+                        <li>Commerce</li>
+                        <li>Economics</li>
+                        <li>Civics</li>
+                        <li>English</li>
+                    </ul>
+                </div>
+                <div class="careers">
+                    <h4>Career Options:</h4>
+                    <ul>
+                        <li>Law</li>
+                        <li>Public Administration</li>
+                        <li>Journalism</li>
+                        <li>Social Work</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="stream-card">
+                <div class="stream-icon">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <h3>HEC (History, Economics, Civics)</h3>
+                <p>Humanities stream for those interested in arts and social sciences.</p>
+                <div class="subjects">
+                    <h4>Subjects:</h4>
+                    <ul>
+                        <li>History</li>
+                        <li>Economics</li>
+                        <li>Civics</li>
+                        <li>English</li>
+                    </ul>
+                </div>
+                <div class="careers">
+                    <h4>Career Options:</h4>
+                    <ul>
+                        <li>Civil Services</li>
+                        <li>Teaching</li>
+                        <li>Archaeology</li>
+                        <li>Politics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="registration-section">
+            <h3>Registration Links</h3>
+            <p>Register for intermediate admissions through these official portals:</p>
+            <div class="registration-grid">
+                <div class="registration-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h4>TS State Board</h4>
+                </div>
+                <div class="registration-card">
+                    <i class="fas fa-school"></i>
+                    <h4>AP State Board</h4>
+                </div>
+                <div class="registration-card">
+                    <i class="fas fa-certificate"></i>
+                    <h4>CBSE</h4>
+                </div>
+                <div class="registration-card">
+                    <i class="fas fa-medal"></i>
+                    <h4>ICSE</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="next-steps">
+            <h3>After Intermediate</h3>
+            <p>After completing intermediate, you can pursue various undergraduate programs:</p>
+            <div class="next-steps-grid">
+                <a href="btech.html" class="next-step-card">B.Tech</a>
+                <a href="degree.html" class="next-step-card">Degree Programs</a>
+                <a href="career-opportunities.html" class="next-step-card">Career Options</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

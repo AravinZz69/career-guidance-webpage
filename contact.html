@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Career Compass</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <h3>Career Compass</h3>
+        </div>
+        <div class="navbar-menu" id="navbarMenu">
+            <a href="home.html" class="nav-item">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="after10th.html" class="nav-item">
+                <i class="fas fa-graduation-cap"></i> After 10th
+            </a>
+            <a href="intermediate.html" class="nav-item">
+                <i class="fas fa-book"></i> Intermediate
+            </a>
+            <a href="diploma.html" class="nav-item">
+                <i class="fas fa-certificate"></i> Diploma
+            </a>
+            <a href="btech.html" class="nav-item">
+                <i class="fas fa-cog"></i> B.Tech
+            </a>
+            <a href="degree.html" class="nav-item">
+                <i class="fas fa-university"></i> Degree
+            </a>
+            <a href="career-opportunities.html" class="nav-item">
+                <i class="fas fa-briefcase"></i> Careers
+            </a>
+            <a href="contact.html" class="nav-item active">
+                <i class="fas fa-phone"></i> Contact
+            </a>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+        <button class="navbar-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our career counselors for personalized guidance and support.</p>
+        </div>
+
+        <div class="contact-info">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h4>Phone Support</h4>
+                    <div class="contact-details">+91 9948557483</div>
+                    <p>Call us for immediate assistance</p>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h4>Email Support</h4>
+                    <div class="contact-details">support@careercompass.com</div>
+                    <p>Send us your queries anytime</p>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Office Address</h4>
+                    <div class="contact-details">Career Compass Center, Kiet , Kakinada</div>
+                    <p>Visit us for personalized guidance</p>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>Working Hours</h4>
+                    <div class="contact-details">Mon - Fri: 9:00 AM - 6:00 PM</div>
+                    <p>Available during business hours</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <h2>Send us a Message</h2>
+            <form id="contactForm" onsubmit="handleContactForm(event)">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject">
+                        <option value="">Select a subject</option>
+                        <option value="career-guidance">Career Guidance</option>
+                        <option value="course-inquiry">Course Inquiry</option>
+                        <option value="admission-help">Admission Help</option>
+                        <option value="general-inquiry">General Inquiry</option>
+                        <option value="technical-support">Technical Support</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required placeholder="Tell us about your career goals and how we can help you..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

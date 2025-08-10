@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Opportunities - Career Compass</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <h3>Career Compass</h3>
+        </div>
+        <div class="navbar-menu" id="navbarMenu">
+            <a href="home.html" class="nav-item">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="after10th.html" class="nav-item">
+                <i class="fas fa-graduation-cap"></i> After 10th
+            </a>
+            <a href="intermediate.html" class="nav-item">
+                <i class="fas fa-book"></i> Intermediate
+            </a>
+            <a href="diploma.html" class="nav-item">
+                <i class="fas fa-certificate"></i> Diploma
+            </a>
+            <a href="btech.html" class="nav-item">
+                <i class="fas fa-cog"></i> B.Tech
+            </a>
+            <a href="degree.html" class="nav-item">
+                <i class="fas fa-university"></i> Degree
+            </a>
+            <a href="career-opportunities.html" class="nav-item active">
+                <i class="fas fa-briefcase"></i> Careers
+            </a>
+            <a href="contact.html" class="nav-item">
+                <i class="fas fa-phone"></i> Contact
+            </a>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+        <button class="navbar-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Career Opportunities</h1>
+            <p>Explore diverse career opportunities across various industries. Understand job roles, salary ranges, and growth prospects to make informed career decisions.</p>
+        </div>
+
+        <div class="sectors-section">
+            <h2>Industry Sectors</h2>
+            <div class="sectors-grid">
+                <div class="sector-card">
+                    <div class="sector-header" style="color: #007bff;">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Technology & Software</h3>
+                    </div>
+                    <div class="jobs-list">
+                        <div class="job-card">
+                            <div class="job-title">Software Developer</div>
+                            <div class="job-salary">₹4-15 LPA</div>
+                            <div class="job-growth">Growth: Very High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Data Scientist</div>
+                            <div class="job-salary">₹6-20 LPA</div>
+                            <div class="job-growth">Growth: Extremely High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">AI/ML Engineer</div>
+                            <div class="job-salary">₹8-25 LPA</div>
+                            <div class="job-growth">Growth: Extremely High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Cybersecurity Analyst</div>
+                            <div class="job-salary">₹5-18 LPA</div>
+                            <div class="job-growth">Growth: Very High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Cloud Architect</div>
+                            <div class="job-salary">₹10-30 LPA</div>
+                            <div class="job-growth">Growth: Very High</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sector-card">
+                    <div class="sector-header" style="color: #28a745;">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Engineering & Manufacturing</h3>
+                    </div>
+                    <div class="jobs-list">
+                        <div class="job-card">
+                            <div class="job-title">Mechanical Engineer</div>
+                            <div class="job-salary">₹3-12 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Civil Engineer</div>
+                            <div class="job-salary">₹3-10 LPA</div>
+                            <div class="job-growth">Growth: Moderate</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Electrical Engineer</div>
+                            <div class="job-salary">₹3-15 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Production Manager</div>
+                            <div class="job-salary">₹5-18 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Quality Engineer</div>
+                            <div class="job-salary">₹3-12 LPA</div>
+                            <div class="job-growth">Growth: Moderate</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sector-card">
+                    <div class="sector-header" style="color: #dc3545;">
+                        <i class="fas fa-heartbeat"></i>
+                        <h3>Healthcare & Life Sciences</h3>
+                    </div>
+                    <div class="jobs-list">
+                        <div class="job-card">
+                            <div class="job-title">Medical Doctor</div>
+                            <div class="job-salary">₹5-50 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Pharmacist</div>
+                            <div class="job-salary">₹3-12 LPA</div>
+                            <div class="job-growth">Growth: Moderate</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Biotechnology Researcher</div>
+                            <div class="job-salary">₹4-15 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Medical Lab Technician</div>
+                            <div class="job-salary">₹2-8 LPA</div>
+                            <div class="job-growth">Growth: Moderate</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Healthcare Administrator</div>
+                            <div class="job-salary">₹4-20 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sector-card">
+                    <div class="sector-header" style="color: #6f42c1;">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Finance & Banking</h3>
+                    </div>
+                    <div class="jobs-list">
+                        <div class="job-card">
+                            <div class="job-title">Financial Analyst</div>
+                            <div class="job-salary">₹4-15 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Investment Banker</div>
+                            <div class="job-salary">₹8-50 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Chartered Accountant</div>
+                            <div class="job-salary">₹5-25 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Risk Manager</div>
+                            <div class="job-salary">₹6-20 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Bank Manager</div>
+                            <div class="job-salary">₹4-18 LPA</div>
+                            <div class="job-growth">Growth: Moderate</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sector-card">
+                    <div class="sector-header" style="color: #fd7e14;">
+                        <i class="fas fa-landmark"></i>
+                        <h3>Government & Public Service</h3>
+                    </div>
+                    <div class="jobs-list">
+                        <div class="job-card">
+                            <div class="job-title">IAS/IPS Officer</div>
+                            <div class="job-salary">₹8-25 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Bank PO</div>
+                            <div class="job-salary">₹4-12 LPA</div>
+                            <div class="job-growth">Growth: Moderate</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">SSC Officer</div>
+                            <div class="job-salary">₹3-10 LPA</div>
+                            <div class="job-growth">Growth: Moderate</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Railway Officer</div>
+                            <div class="job-salary">₹4-15 LPA</div>
+                            <div class="job-growth">Growth: Moderate</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Defense Officer</div>
+                            <div class="job-salary">₹5-20 LPA</div>
+                            <div class="job-growth">Growth: Moderate</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sector-card">
+                    <div class="sector-header" style="color: #e83e8c;">
+                        <i class="fas fa-palette"></i>
+                        <h3>Creative & Media</h3>
+                    </div>
+                    <div class="jobs-list">
+                        <div class="job-card">
+                            <div class="job-title">Graphic Designer</div>
+                            <div class="job-salary">₹2-12 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Content Creator</div>
+                            <div class="job-salary">₹3-15 LPA</div>
+                            <div class="job-growth">Growth: Very High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Digital Marketer</div>
+                            <div class="job-salary">₹3-18 LPA</div>
+                            <div class="job-growth">Growth: Very High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">Video Editor</div>
+                            <div class="job-salary">₹2-10 LPA</div>
+                            <div class="job-growth">Growth: High</div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-title">UX/UI Designer</div>
+                            <div class="job-salary">₹4-20 LPA</div>
+                            <div class="job-growth">Growth: Very High</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="trending-section">
+            <h2>Trending Careers</h2>
+            <div class="trending-grid">
+                <div class="trending-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>Artificial Intelligence Engineer</h3>
+                    <p>Design and develop AI systems and machine learning models</p>
+                    <div class="demand-badge">Extremely High Demand</div>
+                    <div class="skills-list">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Deep Learning</span>
+                        <span class="skill-tag">TensorFlow</span>
+                    </div>
+                </div>
+
+                <div class="trending-card">
+                    <i class="fas fa-chart-bar"></i>
+                    <h3>Data Scientist</h3>
+                    <p>Analyze complex data to help organizations make informed decisions</p>
+                    <div class="demand-badge">Very High Demand</div>
+                    <div class="skills-list">
+                        <span class="skill-tag">Statistics</span>
+                        <span class="skill-tag">Python/R</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Data Visualization</span>
+                    </div>
+                </div>
+
+                <div class="trending-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Cybersecurity Specialist</h3>
+                    <p>Protect organizations from digital threats and cyber attacks</p>
+                    <div class="demand-badge">Very High Demand</div>
+                    <div class="skills-list">
+                        <span class="skill-tag">Network Security</span>
+                        <span class="skill-tag">Ethical Hacking</span>
+                        <span class="skill-tag">Risk Assessment</span>
+                    </div>
+                </div>
+
+                <div class="trending-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Digital Marketing Manager</h3>
+                    <p>Create and manage online marketing campaigns and strategies</p>
+                    <div class="demand-badge">High Demand</div>
+                    <div class="skills-list">
+                        <span class="skill-tag">SEO/SEM</span>
+                        <span class="skill-tag">Social Media</span>
+                        <span class="skill-tag">Analytics</span>
+                        <span class="skill-tag">Content Marketing</span>
+                    </div>
+                </div>
+
+                <div class="trending-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Renewable Energy Engineer</h3>
+                    <p>Develop sustainable energy solutions and green technologies</p>
+                    <div class="demand-badge">High Demand</div>
+                    <div class="skills-list">
+                        <span class="skill-tag">Solar/Wind Tech</span>
+                        <span class="skill-tag">Project Management</span>
+                        <span class="skill-tag">Environmental Science</span>
+                    </div>
+                </div>
+
+                <div class="trending-card">
+                    <i class="fas fa-link"></i>
+                    <h3>Blockchain Developer</h3>
+                    <p>Build decentralized applications and blockchain solutions</p>
+                    <div class="demand-badge">Very High Demand</div>
+                    <div class="skills-list">
+                        <span class="skill-tag">Blockchain</span>
+                        <span class="skill-tag">Smart Contracts</span>
+                        <span class="skill-tag">Cryptocurrency</span>
+                        <span class="skill-tag">DApp Development</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tips-section">
+            <h2>Career Success Tips</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <i class="fas fa-tools"></i>
+                    <h4>Build Relevant Skills</h4>
+                    <p>Focus on acquiring both technical and soft skills demanded by your chosen field</p>
+                </div>
+
+                <div class="tip-card">
+                    <i class="fas fa-hands-helping"></i>
+                    <h4>Gain Practical Experience</h4>
+                    <p>Pursue internships, projects, and hands-on experience in your area of interest</p>
+                </div>
+
+                <div class="tip-card">
+                    <i class="fas fa-users"></i>
+                    <h4>Network Actively</h4>
+                    <p>Connect with professionals, join industry groups, and attend career events</p>
+                </div>
+
+                <div class="tip-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h4>Stay Updated</h4>
+                    <p>Keep learning and stay current with industry trends and emerging technologies</p>
+                </div>
+
+                <div class="tip-card">
+                    <i class="fas fa-folder-open"></i>
+                    <h4>Create a Strong Portfolio</h4>
+                    <p>Showcase your work, projects, and achievements to potential employers</p>
+                </div>
+
+                <div class="tip-card">
+                    <i class="fas fa-comments"></i>
+                    <h4>Prepare for Interviews</h4>
+                    <p>Practice common interview questions and develop your communication skills</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="guidance-section">
+            <h3>Need Personalized Career Guidance?</h3>
+            <p>Our counselors are here to help you choose the right path.</p>
+            <a href="contact.html" class="btn btn-primary">Get Career Guidance</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

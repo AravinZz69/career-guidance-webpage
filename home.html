@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Compass</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <h3>Career Compass</h3>
+        </div>
+        <div class="navbar-menu" id="navbarMenu">
+            <a href="home.html" class="nav-item active">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="after10th.html" class="nav-item">
+                <i class="fas fa-graduation-cap"></i> After 10th
+            </a>
+            <a href="intermediate.html" class="nav-item">
+                <i class="fas fa-book"></i> Intermediate
+            </a>
+            <a href="diploma.html" class="nav-item">
+                <i class="fas fa-certificate"></i> Diploma
+            </a>
+            <a href="btech.html" class="nav-item">
+                <i class="fas fa-cog"></i> B.Tech
+            </a>
+            <a href="degree.html" class="nav-item">
+                <i class="fas fa-university"></i> Degree
+            </a>
+            <a href="career-opportunities.html" class="nav-item">
+                <i class="fas fa-briefcase"></i> Careers
+            </a>
+            <a href="contact.html" class="nav-item">
+                <i class="fas fa-phone"></i> Contact
+            </a>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+        <button class="navbar-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Home Content -->
+    <div class="container">
+        <div class="hero-section">
+            <h1>Welcome to Career Compass</h1>
+            <p>Your journey to a successful career starts here. Let's explore the perfect path for your future.</p>
+            <a href="after10th.html" class="btn btn-primary">Start Exploring</a>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-route"></i>
+                <h3>Personalized Guidance</h3>
+                <p>Get customized career paths based on your interests and academic performance.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-lightbulb"></i>
+                <h3>Expert Advice</h3>
+                <p>Access insights from industry experts and educational counselors.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Career Opportunities</h3>
+                <p>Explore diverse career options and job market trends in various fields.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-users"></i>
+                <h3>Success Stories</h3>
+                <p>Learn from experiences of successful professionals who started their journey here.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

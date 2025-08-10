@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Degree Programs - Career Compass</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <h3>Career Compass</h3>
+        </div>
+        <div class="navbar-menu" id="navbarMenu">
+            <a href="home.html" class="nav-item">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="after10th.html" class="nav-item">
+                <i class="fas fa-graduation-cap"></i> After 10th
+            </a>
+            <a href="intermediate.html" class="nav-item">
+                <i class="fas fa-book"></i> Intermediate
+            </a>
+            <a href="diploma.html" class="nav-item">
+                <i class="fas fa-certificate"></i> Diploma
+            </a>
+            <a href="btech.html" class="nav-item">
+                <i class="fas fa-cog"></i> B.Tech
+            </a>
+            <a href="degree.html" class="nav-item active">
+                <i class="fas fa-university"></i> Degree
+            </a>
+            <a href="career-opportunities.html" class="nav-item">
+                <i class="fas fa-briefcase"></i> Careers
+            </a>
+            <a href="contact.html" class="nav-item">
+                <i class="fas fa-phone"></i> Contact
+            </a>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+        <button class="navbar-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Degree Programs</h1>
+            <p>Degree programs offer comprehensive academic education across various disciplines. Perfect for students interested in research, academics, or diverse career paths.</p>
+        </div>
+
+        <div class="degree-overview">
+            <div class="overview-card">
+                <i class="fas fa-clock"></i>
+                <h3>3-4 Years</h3>
+                <p>Duration</p>
+            </div>
+            <div class="overview-card">
+                <i class="fas fa-book"></i>
+                <h3>Academic</h3>
+                <p>Focus</p>
+            </div>
+            <div class="overview-card">
+                <i class="fas fa-road"></i>
+                <h3>Diverse</h3>
+                <p>Opportunities</p>
+            </div>
+        </div>
+
+        <div class="degree-programs">
+            <h2>Popular Degree Programs</h2>
+            <div class="degrees-grid">
+                <div class="degree-card">
+                    <div class="degree-header" style="color: #28a745;">
+                        <i class="fas fa-flask"></i>
+                        <h3>Bachelor of Science</h3>
+                        <span class="degree-code">B.Sc</span>
+                    </div>
+                    <p class="degree-description">Pursue scientific knowledge and research in various fields.</p>
+                    <div class="degree-details">
+                        <div class="detail-item">
+                            <strong>Duration:</strong> 3 Years
+                        </div>
+                        <div class="detail-item">
+                            <strong>Streams:</strong>
+                            <ul>
+                                <li>MPC (Math, Physics, Chemistry)</li>
+                                <li>BZC (Botany, Zoology, Chemistry)</li>
+                                <li>Computer Science</li>
+                            </ul>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Career Options:</strong>
+                            <ul>
+                                <li>Research Scientist</li>
+                                <li>Lab Technician</li>
+                                <li>Data Analyst</li>
+                                <li>Teacher</li>
+                            </ul>
+                        </div>
+                        <div class="salary-info">₹2-6 LPA</div>
+                    </div>
+                </div>
+
+                <div class="degree-card">
+                    <div class="degree-header" style="color: #007bff;">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Bachelor of Commerce</h3>
+                        <span class="degree-code">B.Com</span>
+                    </div>
+                    <p class="degree-description">Study commerce, accounting, finance, and business management.</p>
+                    <div class="degree-details">
+                        <div class="detail-item">
+                            <strong>Duration:</strong> 3 Years
+                        </div>
+                        <div class="detail-item">
+                            <strong>Streams:</strong>
+                            <ul>
+                                <li>General</li>
+                                <li>Computer Applications</li>
+                                <li>Honours</li>
+                            </ul>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Career Options:</strong>
+                            <ul>
+                                <li>Accountant</li>
+                                <li>Financial Analyst</li>
+                                <li>Banking Professional</li>
+                                <li>Tax Consultant</li>
+                            </ul>
+                        </div>
+                        <div class="salary-info">₹2.5-7 LPA</div>
+                    </div>
+                </div>
+
+                <div class="degree-card">
+                    <div class="degree-header" style="color: #6f42c1;">
+                        <i class="fas fa-book-open"></i>
+                        <h3>Bachelor of Arts</h3>
+                        <span class="degree-code">B.A</span>
+                    </div>
+                    <p class="degree-description">Explore humanities, arts, and social sciences.</p>
+                    <div class="degree-details">
+                        <div class="detail-item">
+                            <strong>Duration:</strong> 3 Years
+                        </div>
+                        <div class="detail-item">
+                            <strong>Streams:</strong>
+                            <ul>
+                                <li>Literature</li>
+                                <li>History</li>
+                                <li>Political Science</li>
+                                <li>Psychology</li>
+                                <li>Economics</li>
+                            </ul>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Career Options:</strong>
+                            <ul>
+                                <li>Civil Services</li>
+                                <li>Journalist</li>
+                                <li>Teacher</li>
+                                <li>Content Writer</li>
+                            </ul>
+                        </div>
+                        <div class="salary-info">₹2-5 LPA</div>
+                    </div>
+                </div>
+
+                <div class="degree-card">
+                    <div class="degree-header" style="color: #dc3545;">
+                        <i class="fas fa-briefcase"></i>
+                        <h3>Bachelor of Business Administration</h3>
+                        <span class="degree-code">BBA</span>
+                    </div>
+                    <p class="degree-description">Learn business management and administrative skills.</p>
+                    <div class="degree-details">
+                        <div class="detail-item">
+                            <strong>Duration:</strong> 3 Years
+                        </div>
+                        <div class="detail-item">
+                            <strong>Streams:</strong>
+                            <ul>
+                                <li>General Management</li>
+                                <li>Marketing</li>
+                                <li>Finance</li>
+                                <li>HR Management</li>
+                            </ul>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Career Options:</strong>
+                            <ul>
+                                <li>Business Manager</li>
+                                <li>Marketing Executive</li>
+                                <li>HR Professional</li>
+                                <li>Entrepreneur</li>
+                            </ul>
+                        </div>
+                        <div class="salary-info">₹3-8 LPA</div>
+                    </div>
+                </div>
+
+                <div class="degree-card">
+                    <div class="degree-header" style="color: #fd7e14;">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Bachelor of Computer Applications</h3>
+                        <span class="degree-code">BCA</span>
+                    </div>
+                    <p class="degree-description">Study computer applications, programming, and software development.</p>
+                    <div class="degree-details">
+                        <div class="detail-item">
+                            <strong>Duration:</strong> 3 Years
+                        </div>
+                        <div class="detail-item">
+                            <strong>Streams:</strong>
+                            <ul>
+                                <li>General</li>
+                                <li>Data Science</li>
+                                <li>Cyber Security</li>
+                            </ul>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Career Options:</strong>
+                            <ul>
+                                <li>Software Developer</li>
+                                <li>Web Developer</li>
+                                <li>System Analyst</li>
+                                <li>Database Administrator</li>
+                            </ul>
+                        </div>
+                        <div class="salary-info">₹3-10 LPA</div>
+                    </div>
+                </div>
+
+                <div class="degree-card">
+                    <div class="degree-header" style="color: #e83e8c;">
+                        <i class="fas fa-palette"></i>
+                        <h3>Bachelor of Fine Arts</h3>
+                        <span class="degree-code">BFA</span>
+                    </div>
+                    <p class="degree-description">Develop artistic skills and creative expression.</p>
+                    <div class="degree-details">
+                        <div class="detail-item">
+                            <strong>Duration:</strong> 3-4 Years
+                        </div>
+                        <div class="detail-item">
+                            <strong>Streams:</strong>
+                            <ul>
+                                <li>Painting</li>
+                                <li>Sculpture</li>
+                                <li>Applied Arts</li>
+                                <li>Digital Arts</li>
+                            </ul>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Career Options:</strong>
+                            <ul>
+                                <li>Artist</li>
+                                <li>Graphic Designer</li>
+                                <li>Art Director</li>
+                                <li>Illustrator</li>
+                            </ul>
+                        </div>
+                        <div class="salary-info">₹2-8 LPA</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="postgrad-section">
+            <h2>Post-Graduate Options</h2>
+            <p>After completing your degree, advance your career with these post-graduate programs:</p>
+            <div class="postgrad-grid">
+                <div class="postgrad-card">
+                    <i class="fas fa-user-tie"></i>
+                    <h4>Master of Business Administration</h4>
+                    <span class="postgrad-code">MBA</span>
+                    <p>Advanced business management and leadership skills</p>
+                </div>
+
+                <div class="postgrad-card">
+                    <i class="fas fa-microscope"></i>
+                    <h4>Master of Science</h4>
+                    <span class="postgrad-code">M.Sc</span>
+                    <p>Specialized research and advanced scientific knowledge</p>
+                </div>
+
+                <div class="postgrad-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h4>Master of Arts</h4>
+                    <span class="postgrad-code">M.A</span>
+                    <p>Advanced study in humanities and social sciences</p>
+                </div>
+
+                <div class="postgrad-card">
+                    <i class="fas fa-code"></i>
+                    <h4>Master of Computer Applications</h4>
+                    <span class="postgrad-code">MCA</span>
+                    <p>Advanced computer programming and system design</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="competitive-exams">
+            <h2>Competitive Exams</h2>
+            <p>Prepare for these competitive exams to secure prestigious government and public sector jobs:</p>
+            <div class="exams-grid">
+                <div class="exam-card">
+                    <i class="fas fa-landmark"></i>
+                    <h4>UPSC Civil Services</h4>
+                    <p>Field: Administration</p>
+                </div>
+
+                <div class="exam-card">
+                    <i class="fas fa-university"></i>
+                    <h4>Banking Exams (IBPS, SBI)</h4>
+                    <p>Field: Banking & Finance</p>
+                </div>
+
+                <div class="exam-card">
+                    <i class="fas fa-id-badge"></i>
+                    <h4>SSC Exams</h4>
+                    <p>Field: Government Jobs</p>
+                </div>
+
+                <div class="exam-card">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h4>Teaching Exams (NET, SET)</h4>
+                    <p>Field: Education</p>
+                </div>
+
+                <div class="exam-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Defense Exams (CDS, NDA)</h4>
+                    <p>Field: Defense Services</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="benefits-section">
+            <h2>Why Choose Degree Programs?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <i class="fas fa-book"></i>
+                    <h4>Academic Foundation</h4>
+                    <p>Strong theoretical knowledge</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-search"></i>
+                    <h4>Research Opportunities</h4>
+                    <p>Contribute to knowledge</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-road"></i>
+                    <h4>Diverse Career Paths</h4>
+                    <p>Multiple options available</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-trophy"></i>
+                    <h4>Competitive Exams</h4>
+                    <p>Gateway to govt. jobs</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

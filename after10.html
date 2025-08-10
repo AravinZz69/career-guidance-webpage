@@ -1,0 +1,118 @@
+<!DOCTYPE html>            <a href="home.html" class="nav-item">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="after10th.html" class="nav-item">
+                <i class="fas fa-graduation-cap"></i> After 10thl lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>After 10th - Career Compass</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation (same as index.html) -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <h3>Career Compass</h3>
+        </div>
+        <div class="navbar-menu" id="navbarMenu">
+            <a href="index.html" class="nav-item">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="after10th.html" class="nav-item active">
+                <i class="fas fa-graduation-cap"></i> After 10th
+            </a>
+            <a href="intermediate.html" class="nav-item">
+                <i class="fas fa-book"></i> Intermediate
+            </a>
+            <a href="diploma.html" class="nav-item">
+                <i class="fas fa-certificate"></i> Diploma
+            </a>
+            <a href="btech.html" class="nav-item">
+                <i class="fas fa-cog"></i> B.Tech
+            </a>
+            <a href="degree.html" class="nav-item">
+                <i class="fas fa-university"></i> Degree
+            </a>
+            <a href="career-opportunities.html" class="nav-item">
+                <i class="fas fa-briefcase"></i> Careers
+            </a>
+            <a href="contact.html" class="nav-item">
+                <i class="fas fa-phone"></i> Contact
+            </a>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+        <button class="navbar-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>What's Next After 10th?</h1>
+            <p>Two excellent pathways await you. Choose the one that aligns with your interests and career goals.</p>
+        </div>
+
+        <div class="pathways-grid">
+            <div class="pathway-card">
+                <div class="pathway-icon">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <h3>Intermediate (11th & 12th)</h3>
+                <p>Choose from various streams like MPC, BiPC, MEC, CEC, or HEC based on your interests.</p>
+                
+                <div class="benefits">
+                    <h4>Benefits:</h4>
+                    <ul>
+                        <li>Foundation for engineering and medical careers</li>
+                        <li>Wide range of undergraduate options</li>
+                        <li>Strong academic foundation</li>
+                        <li>Preparation for competitive exams</li>
+                    </ul>
+                </div>
+                
+                <div class="next-steps">
+                    <h4>Next Steps:</h4>
+                    <p>After intermediate, you can pursue B.Tech, MBBS, B.Sc, or other degree programs.</p>
+                </div>
+                
+                <a href="intermediate.html" class="btn btn-primary">Explore Intermediate</a>
+            </div>
+
+            <div class="pathway-card">
+                <div class="pathway-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h3>Diploma Courses</h3>
+                <p>Gain practical skills in technical fields like Mechanical, Civil, ECE, CSE, and more.</p>
+                
+                <div class="benefits">
+                    <h4>Benefits:</h4>
+                    <ul>
+                        <li>Hands-on practical training</li>
+                        <li>Industry-ready skills</li>
+                        <li>Shorter duration (3 years)</li>
+                        <li>Direct entry to job market</li>
+                    </ul>
+                </div>
+                
+                <div class="next-steps">
+                    <h4>Next Steps:</h4>
+                    <p>After diploma, you can join the workforce or pursue B.Tech through lateral entry.</p>
+                </div>
+                
+                <a href="diploma.html" class="btn btn-primary">Explore Diploma</a>
+            </div>
+        </div>
+
+        <div class="guidance-section">
+            <h3>Need Guidance?</h3>
+            <p>Not sure which path is right for you? Our career counselors are here to help!</p>
+            <a href="contact.html" class="btn btn-secondary">Get Guidance</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
